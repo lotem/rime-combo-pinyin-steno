@@ -75,7 +75,6 @@ zhong wen ZHUN=<zhong wen> ZHUN=<zhong wen>
 zhi shi ZHR=<zhi shi> ZHR=<zhi shi>
 suo wei SURE=<suo wei> SURE=<suo wei>
 yi xia HIAE=<yi xia> HIAE=<yi xia>
-ÜNE=<yong> yuan ÜANE=<yong yuan> ÜANE=<yong yuan>
 
 jing SIANE=<xiang> ZIE=<jie> jian fa
 jian pan HPAN=<jian pan> HPAN=<jian pan>

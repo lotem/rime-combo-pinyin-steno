@@ -232,8 +232,6 @@ Rime [宮保拼音](https://github.com/rime/rime-combo-pinyin) 速記方案（`c
 
   - `SURE` 略代「所謂」。`UR` 改爲其「完全」形式 `URE`。
   - `HIAE` 略代「一下」。用 `AE` 代替 `A` 以區別於基本音節 `HIA`。
-  - `ÜANE` 略代「永遠」。
-     ⟨iong⟩的替代形式 `ÜNE` 與 `ÜAN` 有重合的鍵位，可組合成指法便利的並擊碼。
 
 #### 鏡像借鍵法
 
