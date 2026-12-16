@@ -1,6 +1,6 @@
 # 宮保並技術 · 囧氏自釀縮略碼
 
-配方： ℞ **lotem/rime-combo-pinyin-steno**
+配方：℞ **`lotem/rime-combo-pinyin-steno`**
 
 Rime [宮保拼音](https://github.com/rime/rime-combo-pinyin) 速記方案（`combo_pinyin_steno`）與縮略碼詞庫
 
@@ -24,9 +24,15 @@ Rime [宮保拼音](https://github.com/rime/rime-combo-pinyin) 速記方案（`c
 
 ## 安裝
 
-[東風破](https://github.com/rime/plum) 安裝口令： `bash rime-install combo-pinyin lotem/rime-combo-pinyin-steno`
+使用 [東風破 /plum/](https://github.com/rime/plum) 安裝：
 
-安裝完成後，在輸入法列表中啓用 `combo_pinyin_steno` 方案。
+```sh
+rime install lotem/rime-combo-pinyin-steno --frontend auto
+```
+
+安裝完成後，在輸入法列表中啓用 `combo_pinyin_steno` 方案並重新部署。
+
+更多用法，請參閱 [東風破](https://github.com/rime/plum)、[配方文檔](https://github.com/rime/home/wiki/Recipes)。更多配方見 [rime.im/recipes](https://rime.im/recipes/)。
 
 ### 縮略碼
 
